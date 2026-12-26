@@ -50,6 +50,11 @@ main{max-width:1120px;padding-top:48px}
 .development{color:var(--navy);font-weight:750}
 @media(max-width:840px){.hero{grid-template-columns:minmax(170px,220px) minmax(0,1fr);gap:26px}}
 @media(max-width:680px){.hero{grid-template-columns:1fr;gap:24px}.hero .cover{max-width:220px;margin:0 auto}.book-description h1{font-size:clamp(32px,7.6vw,40px)}.book-description .author{margin:9px 0 18px}}
+
+/* Reassurance stays with its action, ahead of the supporting copy. */
+.option .action-note{margin:6px 0 0;line-height:1.4;text-align:center;min-height:2.8em}
+.option{gap:12px}
+@media(max-width:680px){.option .action-note{min-height:0}.option{gap:15px}}
 </style>
 </head>
 <body>
@@ -65,27 +70,35 @@ main{max-width:1120px;padding-top:48px}
 </section>
 <section class="details" aria-label="Book chapters, feedback and support">
 <div class="option">
+<div class="action-head">
 <a class="btn" href="https://github.com/Tarpanxt/bahamas-trailer-sailing-book-website/releases/latest/download/Book-Sample.pdf">Download completed chapters</a>
+<p class="note action-note">Free PDF · No registration or email required.</p>
+</div>
 <div class="option-copy">
 <h2>What’s included</h2>
 <ul><li>Our two Gulf Stream crossings</li><li>Choosing the right time to sail to the Bahamas</li><li>A story from a fellow cruiser we met along the way</li></ul>
 <p>You're welcome to copy and share the complete, unmodified PDF for noncommercial purposes.</p>
-<p class="note">Free PDF · No registration or email required.</p>
 </div>
 </div>
 <div class="option">
+<div class="action-head">
 <a class="btn" id="feedback-link" href="feedback/">Leave feedback</a>
+<p class="note action-note">You can leave feedback anonymously.</p>
+</div>
 <div class="option-copy">
 <h2>I'd love to hear what you think</h2>
 <p>Whether you're planning your own trip or simply enjoy reading about sailing adventures, your feedback will help me shape the rest of the book.</p>
-<p class="note">You can leave feedback anonymously.</p>
+<p>Which chapters interest you most: the story of our voyage, the practical guide chapters, the side stories from fellow cruisers, or all three?</p>
 </div>
 </div>
 <div class="option">
+<div class="action-head">
 <a class="btn" href="beer/">Buy the skipper a beer</a>
+<p class="note action-note">Entirely optional. The chapters are free to read and share.</p>
+</div>
 <div class="option-copy">
-<p>Enjoyed what I’ve written so far? If you’d like to encourage me to keep writing, a beer for the skipper is always appreciated.</p>
-<p class="note">Entirely optional. The chapters are free to read and share.</p>
+<h2>Enjoyed what I’ve written so far?</h2>
+<p>If you’d like to encourage me to keep writing, a beer for the skipper is always appreciated.</p>
 </div>
 </div>
 </section>
